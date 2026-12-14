@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="theme-color" content="#111a24" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' fill='%23ff715b'/%3E%3Ctext x='12' y='30' font-size='30' font-family='sans-serif' font-weight='bold' fill='%23111820'%3EV%3C/text%3E%3C/svg%3E" />
+    <title>Vice City — Open World</title>
+  </head>
+  <body>
+    <div id="game"></div>
+    <div id="hud">
+      <header class="topbar">
+        <div class="brand"><span class="brand-mark">V</span><div><strong>VICE CITY</strong><small>FREE ROAM</small></div></div>
+        <div class="top-stats">
+          <div class="stat"><span>TIME</span><strong id="clock">08:00</strong></div>
+          <div class="stat"><span>WEATHER</span><strong id="weather">CLEAR</strong></div>
+          <div class="stat money"><span>WALLET</span><strong id="money">$1,250</strong></div>
+        </div>
+      </header>
+      <section class="mission-card">
+        <div class="mission-kicker"><span class="live-dot"></span> AVAILABLE JOB</div>
+        <h1 id="mission-title">A Favor for Sol</h1>
+        <p id="mission-text">Meet Sol by the marina. A quick delivery, easy money.</p>
+        <div class="mission-footer"><span id="district">SOUTH BEACH</span><span id="objective-distance">—</span></div>
+      </section>
+      <div id="toast" class="toast" aria-live="polite"></div>
+      <div class="bottom-hud">
+        <div class="health-panel">
+          <span class="hud-label">VITALS</span>
+          <div class="bar"><i id="stamina-bar"></i></div>
+          <span id="state-label">ON FOOT</span>
+        </div>
+        <div id="speed-panel" class="speed-panel hidden"><strong id="speed">000</strong><span>KM/H</span></div>
+        <div class="controls-hint"><kbd>WASD</kbd> MOVE <kbd>SHIFT</kbd> SPRINT <kbd>E</kbd> INTERACT <kbd>SPACE</kbd> JUMP</div>
+      </div>
+      <div class="crosshair" aria-hidden="true"></div>
+      <div id="touch-controls" class="touch-controls">
+        <div id="stick" class="stick"><div id="stick-knob"></div></div>
+        <div class="touch-actions">
+          <button data-action="jump">JUMP</button>
+          <button data-action="interact" class="action-primary">USE</button>
+          <button data-action="sprint">RUN</button>
+        </div>
+        <div class="touch-drive hidden">
+          <button data-action="brake">BRAKE</button>
+          <button data-action="accelerate" class="action-primary">GAS</button>
+        </div>
+        <div class="touch-look" aria-hidden="true">DRAG TO LOOK</div>
+      </div>
+      <div class="utility-controls">
+        <button id="weather-button" title="Change weather">☼</button>
+        <button id="save-button" title="Save game">SAVE</button>
+      </div>
+      <div id="modal" class="modal hidden">
+        <div class="modal-card">
+          <button id="modal-close" class="modal-close" aria-label="Close">×</button>
+          <span class="mission-kicker">VICE CITY</span>
+          <h2 id="modal-title">Quick Stop</h2>
+          <p id="modal-body">Grab a snack before heading out.</p>
+          <div class="modal-actions"><button id="modal-buy">BUY SNACK · $12</button><button id="modal-cancel" class="secondary">NOT NOW</button></div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
